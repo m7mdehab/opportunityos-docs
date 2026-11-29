@@ -2,7 +2,7 @@
 # OpportunityOS CI Status
 
 - **Private main:** `80f222c` — docs(ci): owner-approved budget rule, no hosted run [skip ci] [ci skip]
-- **Checked:** 2026-11-29T10:42:30Z
+- **Checked:** 2026-11-29T20:33:34Z
 - **Mandatory Governance & Test Suite:** missing
 - **State:** missing
 - **Guard:** missing
